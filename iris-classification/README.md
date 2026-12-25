@@ -1,4 +1,4 @@
-# Iris Flower Classification
+/# Iris Flower Classification
 
 ## Project Overview
 
@@ -78,8 +78,7 @@ The model was evaluated using two methods:
 ### Accuracy Score
 
 Accuracy measures the percentage of correct predictions made by the model.
-
-The model achieved 100% accuracy on the selected test dataset (30 samples).
+The model achieved 100% accuracy on this particular 30-sample test split. This result does not guarantee the same accuracy on other unseen data.
 
 ### Confusion Matrix
 
@@ -87,6 +86,27 @@ The confusion matrix compares actual species labels with predicted species label
 
 The results showed that all 30 test samples were classified correctly, with no misclassifications.
 
+## Visualizations
+
+This project includes three visualizations to help understand the dataset and model performance.
+
+### 1. Iris Species Distribution
+
+The scatter plot compares petal length and petal width across the three Iris species. Each colour represents a different species.
+
+![Iris Species Distribution](iris_data.png)
+
+### 2. Confusion Matrix
+
+The confusion matrix visualizes the comparison between actual and predicted species. Diagonal values represent correct predictions, while values outside the diagonal represent misclassifications.
+
+![Confusion Matrix](confusion_matrix.png)
+
+### 3. Feature Importance
+
+The feature importance chart shows the relative contribution of each measurement to the decisions made by the trained Decision Tree. In this model, petal length has the highest importance score.
+
+![Feature Importance](feature_importance.png)
 
 ## Installation and Execution
 
@@ -126,6 +146,15 @@ pip install -r requirements.txt
 python iris_model.py
 ```
 
+### Generate the dataset visualization
+
+```bash
+python iris_data.py
+```
+This generates `iris_data.png`.
+
+Running `iris_model.py` generates `confusion_matrix.png` and `feature_importance.png`.
+
 ## Project Structure
 
 ```text
@@ -134,13 +163,10 @@ iris-classification/
 ├── iris_model.py
 ├── iris_data.py
 ├── train_test.py
+├── iris_data.png
+├── confusion_matrix.png
+├── feature_importance.png
 ├── README.md
 ├── requirements.txt
 └── .gitignore
 ```
-
-- `iris_model.py`: Main machine-learning classification program.
-- `iris_data.py`: Dataset exploration.
-- `train_test.py`: Training and testing practice.
-- `requirements.txt`: Project dependencies.
-- `.gitignore`: Excludes unnecessary files from Git.
